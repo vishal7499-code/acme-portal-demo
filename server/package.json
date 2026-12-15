@@ -1,0 +1,31 @@
+{
+  "name": "acme-portal-server",
+  "version": "1.0.0",
+  "description": "ACME Computer Institute portal API: Express + MongoDB + JWT",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon --watch src --watch .env src/index.js",
+    "start": "node src/index.js",
+    "seed:courses": "node scripts/seed-courses.js",
+    "create:staff": "node scripts/create-staff.js",
+    "backup": "node scripts/backup.js",
+    "restore": "node scripts/restore.js",
+    "seed:knowledge": "node scripts/seed-knowledge.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.4",
+    "helmet": "^8.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

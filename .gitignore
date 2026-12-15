@@ -1,0 +1,7 @@
+node_modules
+.env
+dist
+.DS_Store
+# Backups contain real student data: never put them on GitHub
+backups
+*.csv
